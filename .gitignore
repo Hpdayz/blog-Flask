@@ -1,0 +1,23 @@
+# Environment variables (contains secrets)
+.env
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+*.pyo
+
+# User uploads (not source code)
+uploads/
+
+# Claude Code internal files
+.claude/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
